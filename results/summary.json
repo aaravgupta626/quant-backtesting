@@ -1,0 +1,147 @@
+{
+  "gold": {
+    "default": {
+      "initial_capital": 10000.0,
+      "final_equity": 10141.607862121195,
+      "net_profit": 141.60786212119456,
+      "total_return_pct": 1.4160786212119358,
+      "max_drawdown_pct": -1.5626713455422658,
+      "trades": 7.0,
+      "win_rate_pct": 85.71428571428571,
+      "profit_factor": 2.028006519252007,
+      "average_trade": 20.22969458874218,
+      "median_trade": 43.237103966652064,
+      "average_bars_held": 2.0,
+      "expectancy_pct": 0.20311804776706807,
+      "sharpe_per_trade": 0.7817313214837129,
+      "calmar_like": 0.9061909436373132
+    },
+    "with_costs": {
+      "initial_capital": 10000.0,
+      "final_equity": 10123.378874790747,
+      "net_profit": 123.37887479074743,
+      "total_return_pct": 1.2337887479074716,
+      "max_drawdown_pct": -1.5842561122683896,
+      "trades": 7.0,
+      "win_rate_pct": 85.71428571428571,
+      "profit_factor": 1.885257079201387,
+      "average_trade": 17.62555354153573,
+      "median_trade": 40.537176319373344,
+      "average_bars_held": 2.0,
+      "expectancy_pct": 0.17734844868954405,
+      "sharpe_per_trade": 0.6860577917907701,
+      "calmar_like": 0.7787811190078936
+    },
+    "tuned_train": {
+      "initial_capital": 10000.0,
+      "final_equity": 11697.85393636456,
+      "net_profit": 1697.8539363645596,
+      "total_return_pct": 16.978539363645595,
+      "max_drawdown_pct": -12.90838238876766,
+      "trades": 53.0,
+      "win_rate_pct": 81.13207547169812,
+      "profit_factor": 1.4437384406253793,
+      "average_trade": 32.03497993140675,
+      "median_trade": 124.91309533119352,
+      "average_bars_held": 4.943396226415095,
+      "expectancy_pct": 0.31659370294399525,
+      "sharpe_per_trade": 1.1470842815682893,
+      "calmar_like": 1.315311156138326
+    },
+    "tuned_test": {
+      "initial_capital": 10000.0,
+      "final_equity": 11412.938702595324,
+      "net_profit": 1412.9387025953238,
+      "total_return_pct": 14.129387025953232,
+      "max_drawdown_pct": -4.785093763330506,
+      "trades": 22.0,
+      "win_rate_pct": 86.36363636363636,
+      "profit_factor": 4.081714548918675,
+      "average_trade": 64.22448648160575,
+      "median_trade": 89.41094605452258,
+      "average_bars_held": 3.590909090909091,
+      "expectancy_pct": 0.6097103785236916,
+      "sharpe_per_trade": 2.3607585673713403,
+      "calmar_like": 2.9527920924414532
+    },
+    "tuned_full": {
+      "initial_capital": 10000.0,
+      "final_equity": 13356.768206137276,
+      "net_profit": 3356.768206137276,
+      "total_return_pct": 33.56768206137277,
+      "max_drawdown_pct": -12.90838238876766,
+      "trades": 75.0,
+      "win_rate_pct": 82.66666666666667,
+      "profit_factor": 1.7770835296492014,
+      "average_trade": 44.75690941516365,
+      "median_trade": 117.24926606010152,
+      "average_bars_held": 5.04,
+      "expectancy_pct": 0.40312672229360774,
+      "sharpe_per_trade": 1.9336093340543237,
+      "calmar_like": 2.6004561261356796
+    },
+    "best_params": {
+      "lr_len": 30,
+      "dev_mult": 0.8,
+      "take_profit": 21.5,
+      "stop_loss": 87.0
+    },
+    "best_score": 5.301349665506825,
+    "seconds": 8.2
+  },
+  "nifty": {
+    "3-red + RSI<30 (canonical)": {
+      "label": "3-red + RSI<30 (canonical)",
+      "trades": 107,
+      "win_rate_pct": 71.02803738317756,
+      "win_rate_gross_pct": 79.43925233644859,
+      "total_pnl_gross": 102.57500000000437,
+      "total_pnl_net": -878.0489149079957,
+      "avg_pnl_gross": 0.9586448598131249,
+      "avg_pnl_net": -8.206064625308372,
+      "avg_holding_bars": 14.588785046728972,
+      "exit_reasons": {
+        "target": 80,
+        "EOD": 27
+      }
+    },
+    "3-red + RSI<30, enhanced (longest middle candle)": {
+      "label": "3-red + RSI<30, enhanced (longest middle candle)",
+      "trades": 53,
+      "win_rate_pct": 77.35849056603774,
+      "win_rate_gross_pct": 84.90566037735849,
+      "total_pnl_gross": 310.525000000016,
+      "total_pnl_net": -175.87143200598388,
+      "avg_pnl_gross": 5.858962264151246,
+      "avg_pnl_net": -3.3183289057732805,
+      "avg_holding_bars": 12.150943396226415,
+      "exit_reasons": {
+        "target": 44,
+        "EOD": 9
+      }
+    },
+    "FVG (original, BIASED -- do not trade)": {
+      "label": "FVG (original, BIASED -- do not trade)",
+      "trades": 0,
+      "win_rate_pct": 0.0,
+      "total_pnl_gross": 0.0,
+      "total_pnl_net": 0.0,
+      "avg_pnl_gross": 0.0,
+      "avg_pnl_net": 0.0,
+      "avg_holding_bars": 0.0,
+      "exit_reasons": {}
+    },
+    "FVG (corrected, no lookahead)": {
+      "label": "FVG (corrected, no lookahead)",
+      "trades": 0,
+      "win_rate_pct": 0.0,
+      "total_pnl_gross": 0.0,
+      "total_pnl_net": 0.0,
+      "avg_pnl_gross": 0.0,
+      "avg_pnl_net": 0.0,
+      "avg_holding_bars": 0.0,
+      "exit_reasons": {}
+    },
+    "seconds": 3.3
+  }
+}

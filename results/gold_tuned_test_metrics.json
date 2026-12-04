@@ -1,0 +1,16 @@
+{
+  "initial_capital": 10000.0,
+  "final_equity": 11412.938702595324,
+  "net_profit": 1412.9387025953238,
+  "total_return_pct": 14.129387025953232,
+  "max_drawdown_pct": -4.785093763330506,
+  "trades": 22.0,
+  "win_rate_pct": 86.36363636363636,
+  "profit_factor": 4.081714548918675,
+  "average_trade": 64.22448648160575,
+  "median_trade": 89.41094605452258,
+  "average_bars_held": 3.590909090909091,
+  "expectancy_pct": 0.6097103785236916,
+  "sharpe_per_trade": 2.3607585673713403,
+  "calmar_like": 2.9527920924414532
+}
